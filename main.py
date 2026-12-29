@@ -1,56 +1,42 @@
-   class Orange:
+class Orange:
+def __init__(self, color, weight):
+self.color = color
+self.weight = weight
 
-    # Constructor to initialize Orange objects
-    def __init__(self, color, weight):
-        # TODO: Initialize color and weight
-        pass
-
-    # Method to display orange details
-    def display(self):
-        # TODO: Display orange color and weight
-        pass
-
+def display(self):
+print(&quot;Orange Color:&quot;, self.color)
+print(&quot;Orange Weight:&quot;, self.weight, &quot;grams&quot;)
 
 class Basket:
+def __init__(self):
+self.oranges = []
 
-    # Constructor to initialize Basket objects
-    def __init__(self):
-        # TODO: Create an empty list to store oranges
-        pass
+def add_orange(self, orange):
+self.oranges.append(orange)
+print(orange.color, &quot;orange added to basket.&quot;)
 
-    # Method to add an orange to the basket
-    def add_orange(self, orange):
-        # TODO: Add orange to the list
-        pass
+def display_basket(self):
+print(&quot;\nBasket Contents:&quot;)
+for orange in self.oranges:
+orange.display()
 
-        # TODO: Display orange added message
+def total_weight(self):
+total = 0
+for orange in self.oranges:
+total += orange.weight
+print(&quot;Total Weight:&quot;, total, &quot;grams&quot;)
 
-    # Method to display basket contents
-    def display_basket(self):
-        # TODO: Display all oranges in the basket
-        pass
+orange1 = Orange(&quot;Red&quot;, 150)
+orange2 = Orange(&quot;Green&quot;, 120)
+orange3 = Orange(&quot;Orange&quot;, 180)
 
-    # Method to calculate total weight
-    def total_weight(self):
-        # TODO: Calculate and display total weight
-        pass
-
-
-# Creating Orange objects
-orange1 = Orange("Red", 150)
-orange2 = Orange("Green", 120)
-orange3 = Orange("Orange", 180)
-
-# Creating a Basket object
 basket = Basket()
 
-# Interaction between objects
 basket.add_orange(orange1)
 basket.add_orange(orange2)
+
 basket.add_orange(orange3)
 
-# Displaying basket details
 basket.display_basket()
 
-# Calculating total weight
 basket.total_weight()
